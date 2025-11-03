@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thallu Vandi Kadai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍴 Thallu Vandi Kadai 🍴</h1>
+    <p>Where Taste Meets Tradition 💖</p>
+  </header>
+
+  <section class="menu">
+    <h2>✨ Our Signature Dishes ✨</h2>
+    <div class="menu-grid">
+      <div class="item">
+        <img src="https://cdn-icons-png.flaticon.com/512/9375/9375277.png" class="food-icon biryani" alt="Biryani">
+        <h1>VARIETY RICE</h1>
+        <h3>Empty Biryani</h3>
+        <p>₹50</p>
+        <h3>Chicken Biriyani</h3>
+        <p>₹80</p>
+        <h3>Sambar Rice</h3>
+        <p>₹40</p>
+        <h3>Curd Rice</h3>
+        <p>₹30</p>
+        <h3>Tomato Rice</h3>
+        <p>₹30</p>
+        <h3>Lemon Rice</h3>
+        <p>₹30</p>
+        <h3>Chilli Biriyani</h3>
+        <p>₹60</p>
+        <h3>LolliPop Biriyani</h3>
+        <p>₹100</p>
+        <h3>Leg Biriyani</h3>
+        <p>₹100</p>
+      </div>
+
+      <div class="item">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046786.png" class="food-icon chicken" alt="Chicken Gravy">
+        <h1>STATARS</h1>
+        <h3>Chicken Gravy</h3>
+        <p>₹60</p>
+        <h3>Egg Gravy</h3>
+        <p>₹20</p>
+        <h3>Chilli chicken</h3>
+        <p>₹50</p>
+        <h3>Leg Piece</h3>
+        <p>₹50</p>
+        <h3>LolliPop</h3>
+        <p>₹50</p>
+      </div>
+
+      <div class="item">
+        <img src="https://cdn-icons-png.flaticon.com/512/9375/9375249.png" class="food-icon dosa" alt="Variety Dosa">
+        <h1>VARIETY DOSA</h1>
+        <h3>Plain Dosa</h3>
+        <p>₹15</p>
+        <h3>Chicken Dosa</h3>
+        <p>₹40</p>
+        <h3>Egg Dosa</h3>
+        <p>₹30</p>
+        <h3>Butter Dosa</h3>
+        <p>₹30</p>
+        <h3>Panner Dosa</h3>
+        <p>₹40</p>
+        <h3>Masala Dosa</h3>
+        <p>₹30</p>
+        <h3>Mushroom Dosa</h3>
+        <p>₹30</p>
+        <h3>Podi Dosa</h3>
+        <p>₹30</p>
+        <h3>Butter Podi Dosa</h3>
+        <p>₹40</p>
+        <h3>Onion Dosa</h3>
+        <p>₹30</p>
+      </div>
+    </div> 
+
+
+    <div class="contact us">
+      <h3>Contact Us :  +91 7667296797 , +91 9597474418 </h3>
+    </div>
+
+    <div class="ADDRESS">
+      <h3> ADDRESS : Udayampalayam Rd,Gounder Mills,Coimbatore,Tamil Nadu-641029</h3>
+    </div>
+  </section>
+
+  <footer>
+    <p>🌿 Taste the Love in Every Bite | © 2025 Thallu Vandi Kadai 🌿</p>
+  </footer>
+
+  <script>
+    // 👥 Visitor Counter (Free API)
+    const counterUrl = 'https://api.countapi.xyz/hit/lalithas-foodshop/menu';
+    fetch(counterUrl)
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById("count").textContent = data.value;
+      })
+      .catch(() => {
+        document.getElementById("count").textContent = "Unavailable";
+      });
+  </script>
+</body>
+</html>
